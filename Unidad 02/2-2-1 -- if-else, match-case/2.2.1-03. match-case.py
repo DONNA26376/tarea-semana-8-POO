@@ -1,5 +1,5 @@
-# switch-case (Python >> match-case)
-dia = input('Ingrese el dia de la semana: ')
+ switch-case (Python >> match-case)
+ dia = input('Ingrese el dia de la semana: ')
 
 match dia:
     case 'lunes':
